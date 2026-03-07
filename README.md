@@ -1,4 +1,4 @@
-## Coach (Running Coach MVP)
+## Coach (Running Coach app)
 
 Monorepo: **FastAPI backend** (`backend/`) + **Next.js frontend** (`frontend/`) with **Supabase (Postgres + Auth)**.
 
