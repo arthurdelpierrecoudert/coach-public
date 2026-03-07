@@ -1,0 +1,21 @@
+# Backend
+backend/.env
+.venv/
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/test_*.py
+backend/.garminconnect/
+*.pyc
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+
+# Supabase CLI
+supabase/.temp/
+supabase/.branches/
+
+# System
+.DS_Store
