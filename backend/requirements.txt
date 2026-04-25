@@ -1,6 +1,6 @@
 fastapi>=0.110.0
 uvicorn[standard]>=0.29.0
-python-dotenv>=1.0.0
+python-dotenv>=1.2.2
 garminconnect>=0.2.8
 garth
 supabase>=2.0.0
